@@ -74,3 +74,21 @@
   #organization .org-teams::after { left: calc((100% - 10px)/4); right: calc((100% - 10px)/4); }
   #organization .org-teams article:nth-child(n)::before { display: none; }
 }
+
+html[lang="en"] #organization .org-pillar > h3 {
+  font-size: 14px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+html[lang="en"] #organization .org-teams h4 {
+  font-size: clamp(12px, 1vw, 15px);
+  line-height: 1.2;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+html[lang="en"] #organization .org-teams p {
+  font-size: clamp(12px, 1vw, 14px);
+  overflow-wrap: anywhere;
+}
