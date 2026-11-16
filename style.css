@@ -246,3 +246,7 @@ footer .footer-brand img{display:none}footer p,footer small{margin-left:0}footer
 .inventory-grid th,.inventory-grid td{padding:8px 14px;border-bottom:1px solid var(--line);text-align:left}
 .inventory-grid tbody th{font-weight:500}
 @media(max-width:600px){#organization .org-pillars{grid-template-columns:1fr}}
+
+.image-dialog p {
+  white-space: pre-line;
+}
