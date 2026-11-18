@@ -250,3 +250,13 @@ footer .footer-brand img{display:none}footer p,footer small{margin-left:0}footer
 .image-dialog p {
   white-space: pre-line;
 }
+
+html[lang="ja"] .process-step-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+html[lang="ja"] .process-step-copy :is(h3, p) {
+  word-break: normal;
+  white-space: normal;
+}
