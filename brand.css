@@ -16,7 +16,8 @@
   width: clamp(66px, 10vw, 132px);
   aspect-ratio: 247 / 58;
   background-color: currentColor;
-  mask: url('assets/misak-logo-mask.svg') 19.01% 61.36% / 206.48% auto no-repeat;
+  mask: url('assets/misak-wordmark.svg') center / contain no-repeat;
+  -webkit-mask: url('assets/misak-wordmark.svg') center / contain no-repeat;
 }
 
 footer .site-logo {
